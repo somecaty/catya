@@ -1,1 +1,373 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>my little archive ♡</title>
+
+<style>
+:root {
+  --pink: #e7b5d1;
+  --light: #fff5fa;
+  --border: #e6c5d8;
+  --text: #76596c;
+  --darkpink: #bd83a8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5eaf0;
+  color: var(--text);
+  font-family: Georgia, serif;
+  font-size: 14px;
+}
+
+/* TOP HEADER */
+
+header {
+  background: #fffafd;
+  border-bottom: 3px solid var(--pink);
+}
+
+.top {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--darkpink);
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.header-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.header-links a {
+  text-decoration: none;
+  color: var(--text);
+  background: #f9e8f1;
+  border: 1px solid var(--border);
+  padding: 8px 13px;
+  border-radius: 4px;
+}
+
+/* NAVIGATION */
+
+nav {
+  background: #f2dce9;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: auto;
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: #865c78;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover,
+.header-links a:hover {
+  color: #bd75a4;
+  text-decoration: underline;
+}
+
+/* PAGE */
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 18px;
+}
+
+.page-title {
+  font-size: 25px;
+  color: #aa7597;
+  border-bottom: 2px solid var(--pink);
+  padding-bottom: 12px;
+}
+
+/* LAYOUT */
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* BOXES */
+
+.box {
+  background: #fffafd;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.box-title {
+  background: #f4dfeb;
+  padding: 11px 14px;
+  font-weight: bold;
+  color: #956781;
+  border-bottom: 1px solid var(--border);
+}
+
+.box-content {
+  padding: 15px;
+  line-height: 1.8;
+}
+
+/* BUTTONS */
+
+.button-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.button-list a {
+  background: #f8e5f0;
+  border: 1px solid var(--border);
+  padding: 7px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #936784;
+}
+
+.button-list a:hover {
+  background: #ebc9dd;
+}
+
+/* MAIN CONTENT */
+
+.main-box {
+  background: #fffafd;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 18px;
+}
+
+.main-title {
+  background: #f4dfeb;
+  padding: 13px 17px;
+  border-bottom: 1px solid var(--border);
+  color: #956781;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.main-content {
+  padding: 20px;
+  line-height: 1.9;
+}
+
+.main-content h3 {
+  color: #b17d9d;
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 7px;
+}
+
+.tag {
+  display: inline-block;
+  background: #f8e5f0;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 3px 8px;
+  margin: 3px;
+  font-size: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #ad87a0;
+  font-size: 12px;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="top">
+    <div class="logo">♡ my little archive</div>
+
+    <div class="header-links">
+      <a href="#home">home</a>
+      <a href="#about">about</a>
+      <a href="#links">links</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#home">Home</a>
+    <a href="#about">Profile</a>
+    <a href="#interests">Interests</a>
+    <a href="#links">Bookmarks</a>
+    <a href="#credits">Credits</a>
+  </div>
+</nav>
+
+<div class="container" id="home">
+
+  <div class="page-title">
+    Welcome to my page ♡
+  </div>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+
+    <aside>
+
+      <div class="box">
+        <div class="box-title">♡ profile</div>
+        <div class="box-content">
+          <b>username:</b> your name
+          <br>
+          <b>pronouns:</b> yours
+          <br>
+          <b>status:</b> online!
+          <br>
+          <b>currently:</b> chilling
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-title">♡ navigation</div>
+        <div class="box-content">
+          <div class="button-list">
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#interests">interests</a>
+            <a href="#links">links</a>
+            <a href="#credits">credits</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-title">♡ little note</div>
+        <div class="box-content">
+          thanks for visiting my page!
+          hope you enjoy your stay ♡
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- MAIN PAGE -->
+
+    <main>
+
+      <div class="main-box" id="about">
+        <div class="main-title">
+          ♡ About me
+        </div>
+
+        <div class="main-content">
+          <h3>hello there!</h3>
+
+          hii! welcome to my little corner of the internet.
+          this is where i keep my interests, links,
+          projects and other things i like!
+
+          <p>
+            feel free to explore and take a look around.
+            thank you for visiting! ♡
+          </p>
+        </div>
+      </div>
+
+      <div class="main-box" id="interests">
+        <div class="main-title">
+          ♡ Interests
+        </div>
+
+        <div class="main-content">
+          <span class="tag">gaming</span>
+          <span class="tag">cats</span>
+          <span class="tag">pastel aesthetics</span>
+          <span class="tag">art</span>
+          <span class="tag">music</span>
+          <span class="tag">cute things</span>
+        </div>
+      </div>
+
+      <div class="main-box" id="links">
+        <div class="main-title">
+          ♡ My links
+        </div>
+
+        <div class="main-content">
+          <div class="button-list">
+            <a href="https://tumblr.com/">Tumblr</a>
+            <a href="https://discord.com/">Discord</a>
+            <a href="https://github.com/">GitHub</a>
+            <a href="https://pinterest.com/">Pinterest</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-box" id="credits">
+        <div class="main-title">
+          ♡ Credits
+        </div>
+
+        <div class="main-content">
+          layout made with love ♡
+          <br>
+          more updates coming soon!
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+</div>
+
+<footer>
+  ♡ made with love · thank you for visiting ♡
+</footer>
+
+</body>
+</html>
+
